@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskFlow</title>
+
+  <style>
+    body {
+      background-color: #3e2723;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    .app {
+      max-width: 420px;
+      margin: 60px auto;
+      background: #5d4037;
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d7ccc8;
+    }
+
+    .tabs {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+    }
+
+    .tab {
+      padding: 6px 10px;
+      border: none;
+      border-radius: 6px;
+      background: #795548;
+      color: white;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .tab.active {
+      background: #d7ccc8;
+      color: #3e2723;
+      font-weight: bold;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: #6d4c41;
+      margin-bottom: 6px;
+      padding: 8px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    input {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 4px;
+      margin-top: 10px;
+    }
+
+    button {
+      cursor: pointer;
+    }
+    .add-task {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.add-task input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+}
+
+.add-task button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #d7ccc8;
+  color: #3e2723;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-task button:hover {
+  background: #bcaaa4;
+}
+
+  </style>
+</head>
+
+<body>
+
+<div class="app">
+  <h1>TaskFlow</h1>
+
+  <!-- TAB DINAMIS -->
+  <div class="tabs"></div>
+
+  <!-- LIST TUGAS -->
+  <ul id="todoList"></ul>
+
+<div class="add-task">
+  <input id="taskInput" placeholder="Tulis tugas di tab ini..." />
+  <button onclick="addTodo()">➕ Tambah</button>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
